@@ -1,0 +1,86 @@
+/* Feuille de style principale */
+
+*{
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', 'Segoe UI',
+  Sans-Serif;
+}
+
+#monFormulaire{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 330px;
+  padding: 2em;
+  background: #8B4513;
+  color: white;
+  border-radius: 10px;
+}
+
+label{
+  font-size: 1.3em;
+}
+
+input{
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  height: 35px;
+  font-size: 1.1em;
+  font-style: italic;
+  border-radius: 3px;
+}
+
+.zoneConditions{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 30px;
+  margin-bottom: 5px;
+}
+
+#conditions{
+  margin: 0px;
+  width: 9%;
+  align-content: center;
+}
+
+.conditions{
+  font-size: 0.8em;
+  font-style: italic;
+  align-content: center;
+}
+
+#monFormulaire button{
+  font-size: 1.3em;
+  padding: 0.5em;
+  border-radius: 10px;
+  transition: 1s;
+}
+
+#monFormulaire button:hover{
+  transform: scale(1.05);
+  background: #8B4513;
+  color: white;
+}
+
+/* Design de la popUp */
+dialog{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+dialog::backdrop{
+  background: rgba(0, 0, 0, 0.5);
+}
